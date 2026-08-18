@@ -1,0 +1,314 @@
+{
+  "admin": {
+    "username": "Havilal",
+    "passwordHash": "493b8e110b12ebd7a52cd350e79b6278:ad8e189705d354873995ef0489c38e976dcc85d84342c8c4bed737ff3914e31d",
+    "mustChangePassword": true,
+    "name": "Havilal Administrator",
+    "email": "admin@adeomotayo.com"
+  },
+  "settings": {
+    "companyName": "Adeomotayo Limited",
+    "phone": "[Add company phone number]",
+    "email": "[Add company email]",
+    "whatsapp": "[Add company WhatsApp number]",
+    "address": "[Add company address]",
+    "businessHours": "[Add business hours]",
+    "googleMapsUrl": "https://maps.google.com",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "tiktok": "",
+      "linkedin": "",
+      "twitter": ""
+    },
+    "copyright": "© 2026 Adeomotayo Limited. All Rights Reserved.",
+    "siteStatus": "online",
+    "seoDefaults": {
+      "title": "Adeomotayo Limited | Agricultural Services in Nigeria",
+      "description": "Adeomotayo Limited provides agricultural services and practical solutions for farmers, individuals, businesses, and agricultural projects in Nigeria.",
+      "keywords": "agricultural services Nigeria, farm management, crop production, agricultural consultancy, farm setup"
+    }
+  },
+  "hero": {
+    "headline": "Growing Opportunities. Building Sustainable Agriculture.",
+    "supportingText": "Adeomotayo Limited provides reliable agricultural services designed to support farmers, businesses, and agricultural projects through practical, sustainable, and results-driven solutions.",
+    "bgImage": "/assets/hero_agri_nigeria.jpg",
+    "primaryCtaText": "Explore Our Agricultural Services",
+    "primaryCtaLink": "#services",
+    "secondaryCtaText": "Contact Us",
+    "secondaryCtaLink": "#contact"
+  },
+  "aboutIntro": {
+    "heading": "Building Value Through Agriculture",
+    "copy": "Adeomotayo Limited is a Nigerian company committed to delivering practical services across agriculture, real estate, and printing. Our agricultural division focuses on providing dependable solutions that help individuals, farmers, businesses, and agricultural projects achieve sustainable growth.",
+    "image": "/assets/farm_management.jpg",
+    "mission": "To provide dependable services that create practical value for our clients while contributing to sustainable economic and community development.",
+    "vision": "To build a trusted Nigerian company known for quality service, innovation, integrity, and sustainable growth.",
+    "values": [
+      "Integrity",
+      "Excellence",
+      "Reliability",
+      "Innovation",
+      "Customer Satisfaction",
+      "Sustainability",
+      "Professionalism"
+    ]
+  },
+  "services": [
+    {
+      "id": "serv-1",
+      "name": "Agricultural Production",
+      "category": "Crop Production",
+      "shortDesc": "Support for crop production and commercial agricultural projects.",
+      "fullDesc": "We offer practical support for crop cultivation, land preparation, field management, and harvesting tailored to Nigerian soil and climate conditions.",
+      "image": "/assets/crop_production.jpg",
+      "icon": "sprout",
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "serv-2",
+      "name": "Farm Management",
+      "category": "Operations",
+      "shortDesc": "Practical farm planning, management, monitoring, and operational support.",
+      "fullDesc": "Our team provides hands-on farm operational supervision, field management, resource allocation, and progress tracking for optimal farm yield.",
+      "image": "/assets/farm_management.jpg",
+      "icon": "briefcase",
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "serv-3",
+      "name": "Agricultural Consultancy",
+      "category": "Advisory",
+      "shortDesc": "Professional guidance for individuals, farmers, businesses, and organizations.",
+      "fullDesc": "Expert advisory for individuals and corporate organizations planning to establish, optimize, or scale agricultural operations in Nigeria.",
+      "image": "/assets/agri_consultancy.jpg",
+      "icon": "lightbulb",
+      "published": true,
+      "order": 3
+    },
+    {
+      "id": "serv-4",
+      "name": "Crop Production",
+      "category": "Cultivation",
+      "shortDesc": "Support for the cultivation and management of selected agricultural crops.",
+      "fullDesc": "Dedicated guidance and field management for cultivating high-demand grains, vegetables, and commercial crops.",
+      "image": "/assets/crop_production.jpg",
+      "icon": "wheat",
+      "published": true,
+      "order": 4
+    },
+    {
+      "id": "serv-5",
+      "name": "Livestock Services",
+      "category": "Livestock",
+      "shortDesc": "Agricultural support related to livestock production and management.",
+      "fullDesc": "Operational and management guidance for poultry, aquaculture, and livestock farming projects.",
+      "image": "/assets/farm_setup.jpg",
+      "icon": "shield-check",
+      "published": true,
+      "order": 5
+    },
+    {
+      "id": "serv-6",
+      "name": "Farm Setup & Development",
+      "category": "Infrastructure",
+      "shortDesc": "Support for individuals and organizations establishing new agricultural projects.",
+      "fullDesc": "Transforming uncultivated land into modern, efficient agricultural setups with irrigation, greenhouse structures, and farm layout planning.",
+      "image": "/assets/farm_setup.jpg",
+      "icon": "tools",
+      "published": true,
+      "order": 6
+    },
+    {
+      "id": "serv-7",
+      "name": "Agricultural Supply",
+      "category": "Input Sourcing",
+      "shortDesc": "Provision or sourcing of agricultural inputs, materials, and related supplies.",
+      "fullDesc": "Sourcing and delivering quality seeds, organic soil amendments, irrigation tools, and essential farm inputs.",
+      "image": "/assets/crop_production.jpg",
+      "icon": "truck",
+      "published": true,
+      "order": 7
+    },
+    {
+      "id": "serv-8",
+      "name": "Agricultural Project Support",
+      "category": "Project Management",
+      "shortDesc": "Support for organizations, investors, and individuals implementing agricultural projects.",
+      "fullDesc": "Structured project implementation, monitoring, and operational execution for agricultural investments and institutional initiatives.",
+      "image": "/assets/hero_agri_nigeria.jpg",
+      "icon": "target",
+      "published": true,
+      "order": 8
+    }
+  ],
+  "featuredServices": [
+    {
+      "title": "Farm Development",
+      "description": "Helping transform agricultural ideas into functional farm projects.",
+      "image": "/assets/farm_setup.jpg",
+      "link": "#contact"
+    },
+    {
+      "title": "Crop Production",
+      "description": "Supporting productive and sustainable crop farming.",
+      "image": "/assets/crop_production.jpg",
+      "link": "#services"
+    },
+    {
+      "title": "Agricultural Consultancy",
+      "description": "Helping clients make informed agricultural decisions.",
+      "image": "/assets/agri_consultancy.jpg",
+      "link": "#contact"
+    },
+    {
+      "title": "Farm Management",
+      "description": "Providing practical support for better farm operations.",
+      "image": "/assets/farm_management.jpg",
+      "link": "#services"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Reliability",
+      "description": "We are committed to dependable service and professional delivery.",
+      "icon": "shield"
+    },
+    {
+      "title": "Practical Solutions",
+      "description": "We focus on solutions that are realistic, useful, and suited to each client's needs.",
+      "icon": "check-circle"
+    },
+    {
+      "title": "Customer Focus",
+      "description": "We work to understand our clients' goals and provide services aligned with their objectives.",
+      "icon": "users"
+    },
+    {
+      "title": "Sustainable Growth",
+      "description": "We believe agriculture should create long-term value for individuals, businesses, and communities.",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Professional Approach",
+      "description": "We combine practical knowledge with organized project execution.",
+      "icon": "award"
+    },
+    {
+      "title": "Local Understanding",
+      "description": "Our approach is informed by the realities and opportunities of the Nigerian agricultural environment.",
+      "icon": "map-pin"
+    }
+  ],
+  "howWeWork": [
+    {
+      "step": "01",
+      "title": "Understand",
+      "description": "We understand the client's agricultural needs, goals, and available resources."
+    },
+    {
+      "step": "02",
+      "title": "Plan",
+      "description": "We develop a practical approach suited to the project."
+    },
+    {
+      "step": "03",
+      "title": "Execute",
+      "description": "We provide the required agricultural service and support."
+    },
+    {
+      "step": "04",
+      "title": "Grow",
+      "description": "We help clients move toward sustainable results and long-term value."
+    }
+  ],
+  "projects": [],
+  "divisions": {
+    "realEstate": {
+      "title": "Real Estate Division",
+      "description": "Property and real estate solutions designed to create lasting value.",
+      "status": "Coming Soon",
+      "image": "/assets/real_estate_teaser.jpg",
+      "buttonText": "Coming Soon",
+      "buttonLink": "#"
+    },
+    "printing": {
+      "title": "Printing Services Division",
+      "description": "Professional printing solutions for individuals, businesses, organizations, and events.",
+      "status": "Coming Soon",
+      "image": "/assets/printing_teaser.jpg",
+      "buttonText": "Coming Soon",
+      "buttonLink": "#"
+    }
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What types of agricultural services does Adeomotayo Limited provide?",
+      "answer": "We provide farm setup & development, farm management, agricultural consultancy, crop production support, livestock services, agricultural supply sourcing, and project management for individuals, businesses, and investors.",
+      "published": true
+    },
+    {
+      "id": "faq-2",
+      "question": "How do I request a consultation or farm management quote?",
+      "answer": "You can fill out our service enquiry form on the Contact page or click the 'Get in Touch' button to outline your project details. You can also chat directly with our team on WhatsApp.",
+      "published": true
+    },
+    {
+      "id": "faq-3",
+      "question": "Does Adeomotayo Limited work with new or first-time farm owners?",
+      "answer": "Yes. We specialize in helping individuals and corporate clients transform land into functional agricultural operations through step-by-step planning and management.",
+      "published": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Babatunde Raji",
+      "company": "Crown Agro Investments",
+      "testimonial": "Adeomotayo Limited delivered exceptional farm management and greenhouse setup for our 20-hectare project in Ogun State. Their practical agronomy advice saved us significant input costs.",
+      "rating": 5,
+      "published": true
+    },
+    {
+      "id": "test-2",
+      "name": "Mrs. Funke Adeleke",
+      "company": "Lagos Commercial Food Hub",
+      "testimonial": "Reliable supply and high-grade agricultural produce. Working with Adeomotayo Limited's crop distribution team has streamlined our bulk sourcing process.",
+      "rating": 5,
+      "published": true
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "enq-1786984445294",
+      "name": "Adebayo Ogunlesi",
+      "company": "AgroAlliance Ltd",
+      "phone": "+2348031234567",
+      "email": "adebayo@agroalliance.ng",
+      "location": "Ibadan, Oyo State",
+      "service": "Farm Setup & Development",
+      "projectType": "Greenhouse Construction",
+      "budget": "NGN 15,000,000",
+      "message": "We require 10 commercial greenhouses installed with automated irrigation.",
+      "date": "2026-08-17T16:34:05.294Z",
+      "read": false
+    },
+    {
+      "id": "enq-1001",
+      "name": "Olumide Adebayo",
+      "company": "GreenField Ventures",
+      "phone": "+234 802 345 6789",
+      "email": "o.adebayo@greenfield.ng",
+      "location": "Ogun State",
+      "service": "Farm Setup & Development",
+      "projectType": "Commercial Farm Establishment",
+      "budget": "NGN 5,000,000 - 10,000,000",
+      "message": "We have 15 hectares of land in Ogun State and require professional farm setup, soil testing, and greenhouse installation guidance.",
+      "date": "2026-08-17T16:00:00.000Z",
+      "read": false
+    }
+  ]
+}

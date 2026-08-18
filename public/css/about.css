@@ -1,0 +1,71 @@
+/* About Us Page & Section */
+.about-page-hero {
+  background-color: var(--primary-deep);
+  color: var(--text-white);
+  padding: 5rem 0 4rem 0;
+  text-align: center;
+}
+
+.about-page-hero h1 {
+  color: var(--text-white);
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.about-page-hero p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.15rem;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.mvv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.mvv-card {
+  background-color: var(--bg-cream);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+}
+
+.mvv-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.mvv-icon {
+  width: 56px;
+  height: 56px;
+  background-color: rgba(212, 175, 55, 0.15);
+  color: var(--secondary-earth);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.values-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.value-chip {
+  padding: 0.5rem 1.25rem;
+  background-color: var(--bg-sand);
+  color: var(--primary-deep);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: adeomotayo-limited
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 24.19.0
+      - key: JWT_SECRET
+        generateValue: true
